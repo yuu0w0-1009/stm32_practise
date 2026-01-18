@@ -1,0 +1,26 @@
+--cpu Cortex-M0+
+"long_push02\startup_stm32l053xx.o"
+"long_push02\main.o"
+"long_push02\stm32l0xx_it.o"
+"long_push02\stm32l0xx_hal_msp.o"
+"long_push02\stm32l0xx_hal_tim.o"
+"long_push02\stm32l0xx_hal_tim_ex.o"
+"long_push02\stm32l0xx_hal.o"
+"long_push02\stm32l0xx_hal_i2c.o"
+"long_push02\stm32l0xx_hal_i2c_ex.o"
+"long_push02\stm32l0xx_hal_rcc.o"
+"long_push02\stm32l0xx_hal_rcc_ex.o"
+"long_push02\stm32l0xx_hal_flash_ramfunc.o"
+"long_push02\stm32l0xx_hal_flash.o"
+"long_push02\stm32l0xx_hal_flash_ex.o"
+"long_push02\stm32l0xx_hal_gpio.o"
+"long_push02\stm32l0xx_hal_dma.o"
+"long_push02\stm32l0xx_hal_pwr.o"
+"long_push02\stm32l0xx_hal_pwr_ex.o"
+"long_push02\stm32l0xx_hal_cortex.o"
+"long_push02\stm32l0xx_hal_exti.o"
+"long_push02\system_stm32l0xx.o"
+--strict --scatter "long_push02\long_push02.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "long_push02.map" -o long_push02\long_push02.axf

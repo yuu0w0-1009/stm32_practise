@@ -1,0 +1,372 @@
+BRR/BSRR(重設/重設設定)
+
+EX
+GPIOA->BRR=0X00FF;|PA0~PA15=1|(前16bit不用)
+GPIOB->BSRR=0XFFFF;|PA0~PA15=1|(前16bit重設,後16bit設定)設定優先
+--------------------------------------------------------
+變數 – volatile 
+
+與該變數有關的運算，不要進行編譯優化，以免出錯。
+--------------------------------------------------------
+GPIO – 位元輸入讀取
+
+HAL_GPIO_ReadPin(GPIOA,GPIO_PIN_1);
+HAL_GPIO_WritePin(GPIOA,GPIO_PIN_1);
+--------------------------------------------------------
+GPIO - ODR 與 IDR 暫存器
+
+EX
+GPIOC->ODR=0XFF;|PC0~PC15輸出1|
+GPIOC->IDR;|取PC0~PC15的值|
+
+ADD
+SEG_7MENT字碼
+ uint8_t Seg_7[] ={0xC0,0xF9,0xC0,0xF9,0xA4,0xB0,0x99,0x92,0x82,0xD8,0x80,0x90,0x88,0x83,0xA7,0xA1,0x86,0x8E};
+--------------------------------------------------------
+計時器PART- 1 - 基本認識與延遲
+
+Counter Period(ARR)：計數週數(自動重載暫存器)
+PreScaler(PSC)：除頻係數
+
+頻率計算
+EX
+求500Hz
+1.ARR數100次
+2.PSC除640
+
+開始計時
+HAL_TIM_Base_Start_IT(&htim21);
+	  (start/stop)
+HAL_TIM_Base_Start(&htim22);
+	  (start/stop)
+
+計時器中斷/旗標
+1.function找
+void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) 
+
+EX
+void HAL_TIM_PeriodElapsedCallback(TIM_HandleTypeDef *htim) {
+    if(htim->Instance==TIM21)
+	TIM21_FLAG=1;
+    if(htim->Instance==TIM6)
+	TIM6_FLAG=1;
+    if(htim->Instance==TIM22)
+	TIM22_FLAG=1;
+}
+
+自訂 Delay 函數
+
+void delay_us(uint32_t d_us){
+  uint32_t LOAD=SysTick->LOAD;
+  uint32_t CTRL=SysTick->CTRL;
+  SysTick->LOAD=(HAL_RCC_GetHCLKFreq()/8000000)*d_us;
+  SysTick->ctrl=0x01;
+  SysTick->val=0x00;
+  while(!(SysTick->CTRL&(1<<16)));
+  SysTick->LOAD=LOAD;
+  SysTick->CTRL=CTRL;
+}
+
+--------------------------------------------------------
+外部中斷 EXTI
+
+一.按鍵
+1.function找
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
+
+EX
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin){
+ if(GPIO_Pin==GPIO_PIN_0){
+   HAL_NVIC_DisableIRQ(EXTI0_1IRQn)
+   sw0_flag=1;
+   d_cnt=HAL_GetTick();
+ }
+}
+
+int main(void) {
+     while(1) {
+       if(sw0_flag){
+         if(HAL_GPIO_ReadPin(GPIOA,GPIO_PIN_0)&&(HAL_GetTick()-d_cnt)>20){
+	   //執行動作
+	   __HAL_GPIO_EXTI_CLEAR_IT(GPIO_PIN_0);
+	   HAL_NVIC_ClearPendingIRQ(EXTI0_1IRQn);
+	   HAL_NVIC_C_EnableIRQ(EXTI0_1IRQn);
+       }
+
+二.旋轉編碼器
+正A_TOUCH;B為高態
+逆A_TOUCH;B為低態
+
+CODE
+
+void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin){
+  if(GPIO_Pin=GPIO_PIN_0){
+    if(FIRST=0&&!(GPIOA->IDR&0X1)){
+      if(GPIOA->IDR&0X2)TURN=1;else TURN=0;
+      FIRST=1;
+    }
+    if(FIRST=1&&GPIOA->IDR&0X1){
+       if(!(GPIOA->IDR&0X2)&&TURN=1)正轉
+       if((GPIOA->IDR&0X2)&&TURN=1)逆轉
+    }
+  }
+  __HAL_GPIO_EXTI_CLEAR_IT(GPIO_PIN_0);
+  HAL_NVIC_ClearPendingIRQ(EXTI0_1_IRQn);
+HAL_NVIC_EnableIRQ(EXTI0_1_IRQn);
+}
+--------------------------------------------------------
+鍵盤掃描
+
+   C0 C1 C2 C3
+R0 1  2  3  A
+R1 4  5  6  B
+R2 7  8  9  C
+R3 *  0  #  D
+
+SCAN CODE
+
+int8_t keypad_scan(uint8_t row){
+	uint8_t keypad_in=(GPIOC->IDR&0xf0)>>4;
+	switch(keypad_in){
+		case 0xe:return row*4;           掃描C0
+		case 0xd:return row*4+1;         掃描C1
+		case 0xb:return row*4+2;         掃描C2
+		case 0x7:return row*4+3;         掃描C3
+		default: return -1;
+	}
+}
+
+
+--------------------------------------------------------
+
+UART - 基本應用
+透過 "ST-LINK" 燒錄器與電腦連接需自行連接TX/RX
+輪詢(Polling)： HAL_UART_Transmit
+中斷(Interrupt)： HAL_UART_Transmit_IT
+直接記憶體存取 DMA(Direct Memory Access)： HAL_UART_Transmit_DMA
+
+code EX
+
+char sbuf[30]="";
+uint8_t a = 12;
+float b = 1.11;
+
+while(1){
+ sprint(sbuf,"value=%4d\r\n",a);
+ HAL_UART_Transmit(&huart1,(uint8_t)&sbuf,strlen(sbuf),255);
+    (輪詢)       (uart通道)(把sbuf轉為uint8_t)        (傳輸速度)
+					(偵測字串長度) 
+}
+
+%d 代表 10 進位，
+%x 代表 16 進位，
+%s 代表字串    ，
+%f 代表浮點數  ，
+%.2f 顯示小數點後兩位
+--------------------------------------------------------
+計時器PART- 2 - PWM
+
+1.PSC/ARR決定頻率
+2.pulse決定工作週期
+
+開始/停止PWM
+HAL_TIM_PWM_Start_IT(&htim21,TIM_CHANNEL_1);
+	  (start/stop)
+HAL_TIM_PWM_Start(&htim22,TIM_CHANNEL_2);
+	  (start/stop)
+
+PSC=32 ARR=1000 HZ=1K
+TIM21->CCR1=500;
+工作週期=50%
+
+一.伺服馬達
+  1.週期為20ms
+    (PSC=32-1 ARR=2000-1) T=20ms
+  2.計算CCR*
+   min=0.5ms CCR*=500
+   max=2.5ms CCR*=2500
+   (2500-500)/180=11 每度
+   TIM->CCR*=1500+(度-90)*11
+--------------------------------------------------------
+
+計時器PART- 3 - Input Capture 輸入捕獲
+
+   1.捕獲:並不知道何時來訊號
+        故PSC設最快頻率
+          ARR設最大
+   2.計算
+     捕獲兩次CCR*的值計算時間
+
+  EX:
+
+  CCR*兩次差 1600 週期=0.125us
+  捕捉到的週期=1600*0.125=0.2ms Hz=5k
+
+一.超音波
+
+ CODE EX
+/* USER CODE BEGIN PFP */
+
+/* USER CODE END PFP */
+
+/* Private user code ---------------------------------------------------------*/
+/* USER CODE BEGIN 0 */
+
+
+volatile uint8_t echo_catch=0,echo_flag=0;
+uint16_t chach_buf;
+float cm;
+char sbuf[30]="";
+
+//-------------delay副程式
+void delay_us(uint32_t d_us){
+	uint32_t load=SysTick->LOAD;
+	uint32_t ctrl=SysTick->CTRL;
+	SysTick->LOAD=(HAL_RCC_GetHCLKFreq()/8000000)*d_us;
+	SysTick->CTRL=0x1;
+	SysTick->VAL=0x0;
+	while(!(SysTick->CTRL&(1<<16)));
+	SysTick->LOAD=load;
+	SysTick->CTRL=ctrl;
+}
+void delay_ms(uint32_t d_ms){
+	uint32_t load=SysTick->LOAD;
+	uint32_t ctrl=SysTick->CTRL;
+	SysTick->LOAD=(HAL_RCC_GetHCLKFreq()/8000)*d_ms;
+	SysTick->CTRL=0x1;
+	SysTick->VAL=0x0;
+	while(!(SysTick->CTRL&(1<<16)));
+	SysTick->LOAD=load;
+	SysTick->CTRL=ctrl;
+}
+
+//-------------捕獲
+
+void HAL_TIM_IC_CaptureCallback(TIM_HandleTypeDef *htim){
+	if(htim->Instance==TIM22 && htim->Channel==HAL_TIM_ACTIVE_CHANNEL_1){
+		if(!echo_catch){
+			TIM22->CNT=0;
+			echo_catch++;
+		}
+		else{
+			chach_buf=TIM22->CCR1;
+			echo_flag=0;
+			HAL_TIM_IC_Stop_IT(&htim22,TIM_CHANNEL_1);
+		}
+	}
+}
+
+//-------------捕獲後計算
+
+float get_echo (void){
+	echo_catch=0;
+	HAL_TIM_IC_Start_IT(&htim22,TIM_CHANNEL_1);
+	GPIOA->BSRR=0x1<<7;
+	delay_us(10);
+	GPIOA->BRR=0x1<<7;
+	while(!echo_flag);
+	echo_flag=0;
+	return (float)chach_buf*0.001745;
+}
+/* USER CODE END 0 */
+
+//-------------主程式傳送資料
+  while (1)
+  {
+	cm=get_echo();
+	sprintf(sbuf,"cm=%.3f\r\n",cm);
+	HAL_UART_Transmit(&huart1,(uint8_t*)sbuf,strlen(sbuf),255);
+  }
+--------------------------------------------------------
+
+ADC PART- 1 - 單通道轉換
+取樣率
+	間隔多久對輸入的類比訊號進行一次轉換，取樣率越高，得到的結果會越接近原來
+	的類比訊號
+解析度
+	以 12bit 的解析度為例
+	總共有2的12次方– 1 = 4095 階
+	則3.3伏每階電壓為3.3/4095=0.0008伏
+
+CODE EX1  (單次轉換)
+
+HAL_ADCEx_Calibration_Start(&hadc,ADC_SINGLE_ENDED);//校正
+while(1){
+  HAL_ADC_Start(&hadc);
+  hal_adc_PollForConversion(&hadc,20);
+  ADC_VALUE=HAL_ADC_GetValue(&hadc);
+  ture_value=ADC_VALUE*3.3/4095;       //3.3伏/12bit解析度
+}
+
+CODE EX2 中斷(連續轉換)
+
+HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef* hadc){
+  adc_flag=1;
+  adc_value=HAL_ADC_GetValue(hadc);
+  ture_value=adc_value*3.3/4095;       //3.3伏/12bit解析度
+}
+
+HAL_ADCEx_Calibration_Start(&hadc,ADC_SINGLE_ENDED);
+
+HAL_ADC_Start_IT(&hadc);
+while(1){
+   if(adc_flag){
+      顯示
+   }
+}
+
+CODE EX3 外部觸發(單次觸發)觸發訊號時間使用計時器
+
+--------------------------------------------------------
+
+ADC PART- 2 - 多通道轉換DMA
+
+Normal 模式
+
+Circular 模式
+
+uint16_t adcbuf[256*2],i;             總容量,
+uint32_t adcsum[2];                   總和未取平均
+float adc_value[2];                   取值
+volatile uint8_t adc_flag;            是否取完值
+char sbuf1[30]="",sbuf2[30]="";       輸出sprintf用
+
+void HAL_ADC_ConvCpltCallback(ADC_HandleTypeDef *hadc){
+	adc_flag=1;
+}
+
+HAL_ADC_Start_DMA(&hadc,(uint32_t*)adcbuf,265);
+
+  while (1)
+  {
+	if(adc_flag){
+		adc_flag=0;
+		i=0;
+	   while(i<256*2){             算總和
+		adcsum[0]+=adcbuf[i++];
+		adcsum[1]+=adcbuf[i++];
+	   }						平均 算值 歸零
+	adc_value[0]=(adcsum[0]>>8)*3.3/4095.0;adcsum[0]=0;
+	adc_value[1]=(adcsum[1]>>8)*3.3/4095.0;adcsum[1]=0;
+}
+HAL_Delay(1000);
+--------------------------------------------------------
+SEG7顯示機制
+
+uint8_t Seg_7[] ={0xC0,0xF9,0xC0,0xF9,0xA4,0xB0,0x99,0x92,0x82,0xD8,0x80,0x90,0x88,0x83,0xA7,0xA1,0x86,0x8E};
+
+uint8_t number[4];
+	
+void seg_str(char *str){
+uint8_t i=0;
+ while((i<8)&&(*str!=' ')){
+    if(*str=='.'){
+     i--;
+     number[i++]&=0x7f;
+    }
+    else{
+     number[i++]=seg[*str&0xf];
+    }
+    str++;
+  }
+}

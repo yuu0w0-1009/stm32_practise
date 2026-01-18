@@ -1,0 +1,26 @@
+--cpu Cortex-M0+
+"exam_110\startup_stm32l053xx.o"
+"exam_110\main.o"
+"exam_110\stm32l0xx_it.o"
+"exam_110\stm32l0xx_hal_msp.o"
+"exam_110\stm32l0xx_hal_tim.o"
+"exam_110\stm32l0xx_hal_tim_ex.o"
+"exam_110\stm32l0xx_hal.o"
+"exam_110\stm32l0xx_hal_i2c.o"
+"exam_110\stm32l0xx_hal_i2c_ex.o"
+"exam_110\stm32l0xx_hal_rcc.o"
+"exam_110\stm32l0xx_hal_rcc_ex.o"
+"exam_110\stm32l0xx_hal_flash_ramfunc.o"
+"exam_110\stm32l0xx_hal_flash.o"
+"exam_110\stm32l0xx_hal_flash_ex.o"
+"exam_110\stm32l0xx_hal_gpio.o"
+"exam_110\stm32l0xx_hal_dma.o"
+"exam_110\stm32l0xx_hal_pwr.o"
+"exam_110\stm32l0xx_hal_pwr_ex.o"
+"exam_110\stm32l0xx_hal_cortex.o"
+"exam_110\stm32l0xx_hal_exti.o"
+"exam_110\system_stm32l0xx.o"
+--strict --scatter "exam_110\exam_110.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "exam_110.map" -o exam_110\exam_110.axf

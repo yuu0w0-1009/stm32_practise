@@ -1,0 +1,26 @@
+--cpu Cortex-M0+
+"systick_test\startup_stm32l053xx.o"
+"systick_test\main.o"
+"systick_test\stm32l0xx_it.o"
+"systick_test\stm32l0xx_hal_msp.o"
+"systick_test\stm32l0xx_hal_tim.o"
+"systick_test\stm32l0xx_hal_tim_ex.o"
+"systick_test\stm32l0xx_hal.o"
+"systick_test\stm32l0xx_hal_i2c.o"
+"systick_test\stm32l0xx_hal_i2c_ex.o"
+"systick_test\stm32l0xx_hal_rcc.o"
+"systick_test\stm32l0xx_hal_rcc_ex.o"
+"systick_test\stm32l0xx_hal_flash_ramfunc.o"
+"systick_test\stm32l0xx_hal_flash.o"
+"systick_test\stm32l0xx_hal_flash_ex.o"
+"systick_test\stm32l0xx_hal_gpio.o"
+"systick_test\stm32l0xx_hal_dma.o"
+"systick_test\stm32l0xx_hal_pwr.o"
+"systick_test\stm32l0xx_hal_pwr_ex.o"
+"systick_test\stm32l0xx_hal_cortex.o"
+"systick_test\stm32l0xx_hal_exti.o"
+"systick_test\system_stm32l0xx.o"
+--strict --scatter "systick_test\systick_test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "systick_test.map" -o systick_test\systick_test.axf

@@ -1,0 +1,17 @@
+../Core/Src/main.c:74:6:delay_us	2
+../Core/Src/main.c:84:6:writec	1
+../Core/Src/main.c:91:6:writed	1
+../Core/Src/main.c:98:6:writes	2
+../Core/Src/main.c:108:6:cl_lcd	1
+../Core/Src/main.c:114:6:init_lcd	1
+../Core/Src/main.c:128:6:writef	4
+../Core/Src/main.c:142:5:main	8
+../Core/Src/main.c:236:6:SystemClock_Config	3
+../Core/Src/main.c:279:13:MX_ADC_Init	6
+../Core/Src/main.c:359:13:MX_TIM6_Init	3
+../Core/Src/main.c:395:13:MX_DMA_Init	1
+../Core/Src/main.c:413:13:MX_GPIO_Init	1
+../Core/Src/main.c:472:6:HAL_ADC_ConvCpltCallback	2
+../Core/Src/main.c:475:6:HAL_TIM_PeriodElapsedCallback	3
+../Core/Src/main.c:482:6:HAL_GPIO_EXTI_Callback	2
+../Core/Src/main.c:495:6:Error_Handler	1

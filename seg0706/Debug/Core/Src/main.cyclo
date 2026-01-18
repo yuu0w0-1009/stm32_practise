@@ -1,0 +1,17 @@
+../Core/Src/main.c:77:6:Delay_us	2
+../Core/Src/main.c:88:6:Delay_ms	1
+../Core/Src/main.c:92:6:HAL_TIM_PeriodElapsedCallback	4
+../Core/Src/main.c:109:6:seg_disp	5
+../Core/Src/main.c:132:6:set_gpio_input	1
+../Core/Src/main.c:142:6:set_gpio_output	1
+../Core/Src/main.c:152:6:dht_start	1
+../Core/Src/main.c:161:9:DHT12_Init	7
+../Core/Src/main.c:182:9:DHT12_Read	5
+../Core/Src/main.c:200:5:main	1
+../Core/Src/main.c:274:6:SystemClock_Config	3
+../Core/Src/main.c:317:13:MX_ADC_Init	5
+../Core/Src/main.c:389:13:MX_TIM6_Init	3
+../Core/Src/main.c:427:13:MX_TIM21_Init	6
+../Core/Src/main.c:484:13:MX_DMA_Init	1
+../Core/Src/main.c:502:13:MX_GPIO_Init	1
+../Core/Src/main.c:548:6:Error_Handler	1

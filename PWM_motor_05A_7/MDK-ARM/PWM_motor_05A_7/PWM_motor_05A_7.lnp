@@ -1,0 +1,26 @@
+--cpu Cortex-M0+
+"pwm_motor_05a_7\startup_stm32l053xx.o"
+"pwm_motor_05a_7\main.o"
+"pwm_motor_05a_7\stm32l0xx_it.o"
+"pwm_motor_05a_7\stm32l0xx_hal_msp.o"
+"pwm_motor_05a_7\stm32l0xx_hal_tim.o"
+"pwm_motor_05a_7\stm32l0xx_hal_tim_ex.o"
+"pwm_motor_05a_7\stm32l0xx_hal.o"
+"pwm_motor_05a_7\stm32l0xx_hal_i2c.o"
+"pwm_motor_05a_7\stm32l0xx_hal_i2c_ex.o"
+"pwm_motor_05a_7\stm32l0xx_hal_rcc.o"
+"pwm_motor_05a_7\stm32l0xx_hal_rcc_ex.o"
+"pwm_motor_05a_7\stm32l0xx_hal_flash_ramfunc.o"
+"pwm_motor_05a_7\stm32l0xx_hal_flash.o"
+"pwm_motor_05a_7\stm32l0xx_hal_flash_ex.o"
+"pwm_motor_05a_7\stm32l0xx_hal_gpio.o"
+"pwm_motor_05a_7\stm32l0xx_hal_dma.o"
+"pwm_motor_05a_7\stm32l0xx_hal_pwr.o"
+"pwm_motor_05a_7\stm32l0xx_hal_pwr_ex.o"
+"pwm_motor_05a_7\stm32l0xx_hal_cortex.o"
+"pwm_motor_05a_7\stm32l0xx_hal_exti.o"
+"pwm_motor_05a_7\system_stm32l0xx.o"
+--strict --scatter "PWM_motor_05A_7\PWM_motor_05A_7.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "PWM_motor_05A_7.map" -o PWM_motor_05A_7\PWM_motor_05A_7.axf

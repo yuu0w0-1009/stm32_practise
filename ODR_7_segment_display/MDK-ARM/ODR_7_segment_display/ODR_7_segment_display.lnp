@@ -1,0 +1,26 @@
+--cpu Cortex-M0+
+"odr_7_segment_display\startup_stm32l053xx.o"
+"odr_7_segment_display\main.o"
+"odr_7_segment_display\stm32l0xx_it.o"
+"odr_7_segment_display\stm32l0xx_hal_msp.o"
+"odr_7_segment_display\stm32l0xx_hal_tim.o"
+"odr_7_segment_display\stm32l0xx_hal_tim_ex.o"
+"odr_7_segment_display\stm32l0xx_hal.o"
+"odr_7_segment_display\stm32l0xx_hal_i2c.o"
+"odr_7_segment_display\stm32l0xx_hal_i2c_ex.o"
+"odr_7_segment_display\stm32l0xx_hal_rcc.o"
+"odr_7_segment_display\stm32l0xx_hal_rcc_ex.o"
+"odr_7_segment_display\stm32l0xx_hal_flash_ramfunc.o"
+"odr_7_segment_display\stm32l0xx_hal_flash.o"
+"odr_7_segment_display\stm32l0xx_hal_flash_ex.o"
+"odr_7_segment_display\stm32l0xx_hal_gpio.o"
+"odr_7_segment_display\stm32l0xx_hal_dma.o"
+"odr_7_segment_display\stm32l0xx_hal_pwr.o"
+"odr_7_segment_display\stm32l0xx_hal_pwr_ex.o"
+"odr_7_segment_display\stm32l0xx_hal_cortex.o"
+"odr_7_segment_display\stm32l0xx_hal_exti.o"
+"odr_7_segment_display\system_stm32l0xx.o"
+--strict --scatter "ODR_7_segment_display\ODR_7_segment_display.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "ODR_7_segment_display.map" -o ODR_7_segment_display\ODR_7_segment_display.axf

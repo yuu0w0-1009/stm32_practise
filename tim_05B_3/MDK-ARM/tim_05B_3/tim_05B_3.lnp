@@ -1,0 +1,28 @@
+--cpu Cortex-M0+
+"tim_05b_3\startup_stm32l053xx.o"
+"tim_05b_3\main.o"
+"tim_05b_3\stm32l0xx_it.o"
+"tim_05b_3\stm32l0xx_hal_msp.o"
+"tim_05b_3\stm32l0xx_hal_tim.o"
+"tim_05b_3\stm32l0xx_hal_tim_ex.o"
+"tim_05b_3\stm32l0xx_hal.o"
+"tim_05b_3\stm32l0xx_hal_i2c.o"
+"tim_05b_3\stm32l0xx_hal_i2c_ex.o"
+"tim_05b_3\stm32l0xx_hal_rcc.o"
+"tim_05b_3\stm32l0xx_hal_rcc_ex.o"
+"tim_05b_3\stm32l0xx_hal_flash_ramfunc.o"
+"tim_05b_3\stm32l0xx_hal_flash.o"
+"tim_05b_3\stm32l0xx_hal_flash_ex.o"
+"tim_05b_3\stm32l0xx_hal_gpio.o"
+"tim_05b_3\stm32l0xx_hal_dma.o"
+"tim_05b_3\stm32l0xx_hal_pwr.o"
+"tim_05b_3\stm32l0xx_hal_pwr_ex.o"
+"tim_05b_3\stm32l0xx_hal_cortex.o"
+"tim_05b_3\stm32l0xx_hal_exti.o"
+"tim_05b_3\stm32l0xx_hal_uart.o"
+"tim_05b_3\stm32l0xx_hal_uart_ex.o"
+"tim_05b_3\system_stm32l0xx.o"
+--strict --scatter "tim_05B_3\tim_05B_3.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "tim_05B_3.map" -o tim_05B_3\tim_05B_3.axf

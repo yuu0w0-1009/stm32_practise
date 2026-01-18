@@ -1,0 +1,6 @@
+../Core/Src/LCD1602.c:10:6:Delay_us	2
+../Core/Src/LCD1602.c:19:6:writec	1
+../Core/Src/LCD1602.c:26:6:writed	1
+../Core/Src/LCD1602.c:34:6:writes	2
+../Core/Src/LCD1602.c:42:6:clear_LCD	3
+../Core/Src/LCD1602.c:50:6:Initialize_LCD	1

@@ -1,0 +1,2235 @@
+16:02:08 **** Incremental Build of configuration Debug for project lcd01 ****
+make -j8 all 
+arm-none-eabi-size  lcd01.elf 
+   text	   data	    bss	    dec	    hex	filename
+  35572	    492	   4284	  40348	   9d9c	lcd01.elf
+Finished building: default.size.stdout
+ 
+16:02:15 **** Incremental Build of configuration Debug for project lcd01 ****
+make -j8 all 
+arm-none-eabi-size  lcd01.elf 
+   text	   data	    bss	    dec	    hex	filename
+  35572	    492	   4284	  40348	   9d9c	lcd01.elf
+Finished building: default.size.stdout
+ 
+09:22:59 **** Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_adc_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_cortex.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_cortex.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_cortex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_cortex.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_dma.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_dma.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_dma.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_dma.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_exti.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_exti.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_exti.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_exti.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ex.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ex.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ramfunc.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ramfunc.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ramfunc.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_flash_ramfunc.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_gpio.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_gpio.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_gpio.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_gpio.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c_ex.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c_ex.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_i2c_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr_ex.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr_ex.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_pwr_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc_ex.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc_ex.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_rcc_ex.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim.o"
+arm-none-eabi-gcc "../Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim_ex.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim_ex.d" -MT"Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim_ex.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Drivers/STM32L0xx_HAL_Driver/Src/stm32l0xx_hal_tim_ex.o"
+arm-none-eabi-gcc -mcpu=cortex-m0plus -g3 -DDEBUG -c -x assembler-with-cpp -MMD -MP -MF"Core/Startup/startup_stm32l053r8tx.d" -MT"Core/Startup/startup_stm32l053r8tx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Startup/startup_stm32l053r8tx.o" "../Core/Startup/startup_stm32l053r8tx.s"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32l0xx_hal_msp.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l0xx_hal_msp.d" -MT"Core/Src/stm32l0xx_hal_msp.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32l0xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32l0xx_it.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l0xx_it.d" -MT"Core/Src/stm32l0xx_it.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32l0xx_it.o"
+arm-none-eabi-gcc "../Core/Src/syscalls.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/syscalls.d" -MT"Core/Src/syscalls.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/syscalls.o"
+arm-none-eabi-gcc "../Core/Src/sysmem.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/sysmem.d" -MT"Core/Src/sysmem.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/sysmem.o"
+arm-none-eabi-gcc "../Core/Src/system_stm32l0xx.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/system_stm32l0xx.d" -MT"Core/Src/system_stm32l0xx.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/system_stm32l0xx.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12048	     12	   1860	  13920	   3660	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:23:10 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:68:10: warning: type defaults to 'int' in declaration of 's7sc' [-Wimplicit-int]
+   68 | volatile s7sc=0,s7sc=0,value=0;
+      |          ^~~~
+../Core/Src/main.c:68:17: warning: type defaults to 'int' in declaration of 's7sc' [-Wimplicit-int]
+   68 | volatile s7sc=0,s7sc=0,value=0;
+      |                 ^~~~
+../Core/Src/main.c:68:17: error: redefinition of 's7sc'
+../Core/Src/main.c:68:10: note: previous definition of 's7sc' with type 'int'
+   68 | volatile s7sc=0,s7sc=0,value=0;
+      |          ^~~~
+../Core/Src/main.c:68:24: warning: type defaults to 'int' in declaration of 'value' [-Wimplicit-int]
+   68 | volatile s7sc=0,s7sc=0,value=0;
+      |                        ^~~~~
+../Core/Src/main.c: In function 'HAL_TIM_PeriodElapsedCallback':
+../Core/Src/main.c:72:20: error: 'cnt4m' undeclared (first use in this function)
+   72 |                 if(cnt4m<3)cnt4m++;else {
+      |                    ^~~~~
+../Core/Src/main.c:72:20: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+09:23:44 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:68:25: error: redefinition of 's7sc'
+   68 | volatile uint8_t s7sc=0,s7sc=0,value=0;
+      |                         ^~~~
+../Core/Src/main.c:68:18: note: previous definition of 's7sc' with type 'uint8_t' {aka 'volatile unsigned char'}
+   68 | volatile uint8_t s7sc=0,s7sc=0,value=0;
+      |                  ^~~~
+../Core/Src/main.c: In function 'HAL_TIM_PeriodElapsedCallback':
+../Core/Src/main.c:72:20: error: 'cnt4m' undeclared (first use in this function)
+   72 |                 if(cnt4m<3)cnt4m++;else {
+      |                    ^~~~~
+../Core/Src/main.c:72:20: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+09:24:28 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12200	     36	   1868	  14104	   3718	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:24:58 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12200	     36	   1868	  14104	   3718	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:25:40 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12364	     36	   1868	  14268	   37bc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:27:22 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12364	     36	   1868	  14268	   37bc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:29:02 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12364	     36	   1868	  14268	   37bc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:29:29 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12364	     36	   1868	  14268	   37bc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:29:50 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12364	     36	   1868	  14268	   37bc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:30:38 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12352	     36	   1868	  14256	   37b0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:31:30 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12352	     36	   1868	  14256	   37b0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:32:00 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12352	     36	   1868	  14256	   37b0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:32:21 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12352	     36	   1868	  14256	   37b0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:34:26 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12352	     32	   1864	  14248	   37a8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:34:49 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12352	     32	   1864	  14248	   37a8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:35:10 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12352	     32	   1864	  14248	   37a8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:36:23 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:30: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  125 |           GPIOC->ODR=~(s7[0])&0xFF|scan[s7sc]<<8;
+      |                      ~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12356	     32	   1864	  14252	   37ac	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:36:37 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:125:32: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  125 |           GPIOC->ODR=(~(s7[0]))&0xFF|scan[s7sc]<<8;
+      |                      ~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12356	     32	   1864	  14252	   37ac	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:52:30 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:143:42: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  143 |           GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                      ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:145:44: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  145 |           GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                      ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12596	     40	   1864	  14500	   38a4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:53:01 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:143:42: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  143 |           GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                      ~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12372	     40	   1864	  14276	   37c4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:56:01 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:69:44: error: redefinition of 'change'
+   69 | volatile uint8_t change=0,s7sc=0,cnt500m=1,change=0;
+      |                                            ^~~~~~
+../Core/Src/main.c:69:18: note: previous definition of 'change' with type 'uint8_t' {aka 'volatile unsigned char'}
+   69 | volatile uint8_t change=0,s7sc=0,cnt500m=1,change=0;
+      |                  ^~~~~~
+../Core/Src/main.c: In function 'HAL_TIM_PeriodElapsedCallback':
+../Core/Src/main.c:93:20: error: 'cnt4m' undeclared (first use in this function)
+   93 |                 if(cnt4m<3)cnt4m++;else {
+      |                    ^~~~~
+../Core/Src/main.c:93:20: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:148:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  148 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:150:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  150 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+09:56:18 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:148:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  148 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:150:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  150 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12452	     44	   1868	  14364	   381c	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:57:20 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:148:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  148 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:150:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  150 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12464	     40	   1864	  14368	   3820	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:58:25 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:148:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  148 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:150:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  150 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12516	     40	   1864	  14420	   3854	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:58:42 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:148:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  148 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:150:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  150 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12464	     40	   1864	  14368	   3820	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:59:24 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:149:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  149 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:151:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  151 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12520	     40	   1872	  14432	   3860	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+09:59:49 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:149:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  149 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:151:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  151 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12520	     40	   1872	  14432	   3860	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:00:29 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:149:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  149 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:151:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  151 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12520	     40	   1872	  14432	   3860	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:17:56 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:150:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  150 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:152:53: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  152 |                   GPIOC->ODR=(~(fs7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12524	     56	   1872	  14452	   3874	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:24:24 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:170:45: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  170 |                   GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:172:47: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  172 |                   GPIOC->ODR=(~(temp[s7sc+4]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:162:11: warning: label 'case3' defined but not used [-Wunused-label]
+  162 |           case3:
+      |           ^~~~~
+../Core/Src/main.c:158:11: warning: label 'case2' defined but not used [-Wunused-label]
+  158 |           case2:
+      |           ^~~~~
+../Core/Src/main.c:154:11: warning: label 'case1' defined but not used [-Wunused-label]
+  154 |           case1:
+      |           ^~~~~
+../Core/Src/main.c:150:11: warning: label 'case0' defined but not used [-Wunused-label]
+  150 |           case0:
+      |           ^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12508	     16	   1872	  14396	   383c	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:27:36 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/stm32l0xx_hal_msp.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l0xx_hal_msp.d" -MT"Core/Src/stm32l0xx_hal_msp.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32l0xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32l0xx_it.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32l0xx_it.d" -MT"Core/Src/stm32l0xx_it.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/stm32l0xx_it.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:153:43: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  153 |                 GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                            ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:158:43: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  158 |                 GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                            ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:163:43: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  163 |                 GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                            ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:168:43: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  168 |                 GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                            ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:165:11: warning: label 'case3' defined but not used [-Wunused-label]
+  165 |           case3:
+      |           ^~~~~
+../Core/Src/main.c:160:11: warning: label 'case2' defined but not used [-Wunused-label]
+  160 |           case2:
+      |           ^~~~~
+../Core/Src/main.c:155:11: warning: label 'case1' defined but not used [-Wunused-label]
+  155 |           case1:
+      |           ^~~~~
+../Core/Src/main.c:150:11: warning: label 'case0' defined but not used [-Wunused-label]
+  150 |           case0:
+      |           ^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12432	     12	   1868	  14312	   37e8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:33:53 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:76:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+   76 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c:76:9: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:84:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+   84 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'dht_start':
+../Core/Src/main.c:94:9: warning: implicit declaration of function 'Delay_ms' [-Wimplicit-function-declaration]
+   94 |         Delay_ms(1);
+      |         ^~~~~~~~
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:108:6: warning: conflicting types for 'Delay_ms'; have 'void(uint32_t)' {aka 'void(long unsigned int)'}
+  108 | void Delay_ms(uint32_t d_ms) {
+      |      ^~~~~~~~
+../Core/Src/main.c:94:9: note: previous implicit declaration of 'Delay_ms' with type 'void(uint32_t)' {aka 'void(long unsigned int)'}
+   94 |         Delay_ms(1);
+      |         ^~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:176:45: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  176 |                   GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:178:47: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  178 |                   GPIOC->ODR=(~(temp[s7sc+4]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~^~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+10:34:17 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:76:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+   76 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c:76:9: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:84:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+   84 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:177:45: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  177 |                   GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:179:47: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  179 |                   GPIOC->ODR=(~(temp[s7sc+4]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~^~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+10:35:00 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:143:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  143 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c:143:9: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:151:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  151 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:176:45: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  176 |                   GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:178:47: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  178 |                   GPIOC->ODR=(~(temp[s7sc+4]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:157:8: warning: 'dht_start' defined but not used [-Wunused-function]
+  157 |   void dht_start(void)
+      |        ^~~~~~~~~
+../Core/Src/main.c:141:8: warning: 'set_gpio_input' defined but not used [-Wunused-function]
+  141 |   void set_gpio_input(void)
+      |        ^~~~~~~~~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+10:36:00 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:176:45: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  176 |                   GPIOC->ODR=(~(temp[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:178:47: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  178 |                   GPIOC->ODR=(~(temp[s7sc+4]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12540	     16	   1872	  14428	   385c	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:36:52 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:176:43: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  176 |                   GPIOC->ODR=(~(s7[s7sc]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:178:45: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  178 |                   GPIOC->ODR=(~(s7[s7sc+4]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12540	     32	   1872	  14444	   386c	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:37:36 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:176:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  176 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:178:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  178 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12556	     40	   1872	  14468	   3884	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:37:52 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:176:50: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  176 |                   GPIOC->ODR=(~(s7[value[s7sc]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~^~~~~
+../Core/Src/main.c:178:52: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  178 |                   GPIOC->ODR=(~(s7[value[s7sc+4]]))&0xFF|scan[s7sc]<<8;
+      |                              ~~~~~~~~~~~~~~~~~~~~~~^~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  12556	     40	   1872	  14468	   3884	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+10:42:10 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:143:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  143 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c:143:9: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:151:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  151 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:178:45: error: expected ']' before ')' token
+  178 |                           font=~(s7[value[0]);
+      |                                             ^
+      |                                             ]
+../Core/Src/main.c:180:45: error: expected ']' before ')' token
+  180 |                           font=~(s7[value[4]);
+      |                                             ^
+      |                                             ]
+../Core/Src/main.c:182:11: error: duplicate label 'case0'
+  182 |           case0:
+      |           ^~~~~
+../Core/Src/main.c:176:11: note: previous definition of 'case0' with type 'void'
+  176 |           case0:
+      |           ^~~~~
+../Core/Src/main.c:184:45: error: expected ']' before ')' token
+  184 |                           font=~(s7[value[1]);
+      |                                             ^
+      |                                             ]
+../Core/Src/main.c:186:46: error: expected ']' before ')' token
+  186 |                           font=~(fs7[value[5]);
+      |                                              ^
+      |                                              ]
+../Core/Src/main.c:188:11: error: duplicate label 'case0'
+  188 |           case0:
+      |           ^~~~~
+../Core/Src/main.c:176:11: note: previous definition of 'case0' with type 'void'
+  176 |           case0:
+      |           ^~~~~
+../Core/Src/main.c:190:45: error: expected ']' before ')' token
+  190 |                           font=~(s7[value[2]);
+      |                                             ^
+      |                                             ]
+../Core/Src/main.c:192:45: error: expected ']' before ')' token
+  192 |                           font=~(s7[value[6]);
+      |                                             ^
+      |                                             ]
+../Core/Src/main.c:194:11: error: duplicate label 'case0'
+  194 |           case0:
+      |           ^~~~~
+../Core/Src/main.c:176:11: note: previous definition of 'case0' with type 'void'
+  176 |           case0:
+      |           ^~~~~
+../Core/Src/main.c:196:45: error: expected ']' before ')' token
+  196 |                           font=~(s7[value[3]);
+      |                                             ^
+      |                                             ]
+../Core/Src/main.c:198:45: error: expected ']' before ')' token
+  198 |                           font=~(s7[value[7]);
+      |                                             ^
+      |                                             ]
+../Core/Src/main.c:204:36: warning: suggest parentheses around arithmetic in operand of '|' [-Wparentheses]
+  204 |                   GPIOC->ODR=(~font&0xFF|scan[s7sc]<<8;
+      |                               ~~~~~^~~~~
+../Core/Src/main.c:204:55: error: expected ')' before ';' token
+  204 |                   GPIOC->ODR=(~font&0xFF|scan[s7sc]<<8;
+      |                              ~                        ^
+      |                                                       )
+../Core/Src/main.c:207:4: error: expected ';' before '}' token
+  207 |   }
+      |    ^
+      |    ;
+  208 |   /* USER CODE END 3 */
+  209 | }
+      | ~   
+../Core/Src/main.c:258:13: error: invalid storage class for function 'MX_ADC_Init'
+  258 | static void MX_ADC_Init(void)
+      |             ^~~~~~~~~~~
+../Core/Src/main.c:330:13: error: invalid storage class for function 'MX_TIM6_Init'
+  330 | static void MX_TIM6_Init(void)
+      |             ^~~~~~~~~~~~
+../Core/Src/main.c:368:13: error: invalid storage class for function 'MX_TIM21_Init'
+  368 | static void MX_TIM21_Init(void)
+      |             ^~~~~~~~~~~~~
+../Core/Src/main.c:425:13: error: invalid storage class for function 'MX_DMA_Init'
+  425 | static void MX_DMA_Init(void)
+      |             ^~~~~~~~~~~
+../Core/Src/main.c:443:13: error: invalid storage class for function 'MX_GPIO_Init'
+  443 | static void MX_GPIO_Init(void)
+      |             ^~~~~~~~~~~~
+../Core/Src/main.c:498:1: error: expected declaration or statement at end of input
+  498 | }
+      | ^
+../Core/Src/main.c:176:11: warning: label 'case0' defined but not used [-Wunused-label]
+  176 |           case0:
+      |           ^~~~~
+../Core/Src/main.c: At top level:
+../Core/Src/main.c:55:13: warning: 'MX_GPIO_Init' used but never defined
+   55 | static void MX_GPIO_Init(void);
+      |             ^~~~~~~~~~~~
+../Core/Src/main.c:56:13: warning: 'MX_DMA_Init' used but never defined
+   56 | static void MX_DMA_Init(void);
+      |             ^~~~~~~~~~~
+../Core/Src/main.c:57:13: warning: 'MX_TIM6_Init' used but never defined
+   57 | static void MX_TIM6_Init(void);
+      |             ^~~~~~~~~~~~
+../Core/Src/main.c:58:13: warning: 'MX_ADC_Init' used but never defined
+   58 | static void MX_ADC_Init(void);
+      |             ^~~~~~~~~~~
+../Core/Src/main.c:59:13: warning: 'MX_TIM21_Init' used but never defined
+   59 | static void MX_TIM21_Init(void);
+      |             ^~~~~~~~~~~~~
+../Core/Src/main.c:489:6: warning: 'Error_Handler' defined but not used [-Wunused-function]
+  489 | void Error_Handler(void)
+      |      ^~~~~~~~~~~~~
+../Core/Src/main.c:443:13: warning: 'MX_GPIO_Init' defined but not used [-Wunused-function]
+  443 | static void MX_GPIO_Init(void)
+      |             ^~~~~~~~~~~~
+../Core/Src/main.c:425:13: warning: 'MX_DMA_Init' defined but not used [-Wunused-function]
+  425 | static void MX_DMA_Init(void)
+      |             ^~~~~~~~~~~
+../Core/Src/main.c:368:13: warning: 'MX_TIM21_Init' defined but not used [-Wunused-function]
+  368 | static void MX_TIM21_Init(void)
+      |             ^~~~~~~~~~~~~
+../Core/Src/main.c:330:13: warning: 'MX_TIM6_Init' defined but not used [-Wunused-function]
+  330 | static void MX_TIM6_Init(void)
+      |             ^~~~~~~~~~~~
+../Core/Src/main.c:258:13: warning: 'MX_ADC_Init' defined but not used [-Wunused-function]
+  258 | static void MX_ADC_Init(void)
+      |             ^~~~~~~~~~~
+../Core/Src/main.c:215:6: warning: 'SystemClock_Config' defined but not used [-Wunused-function]
+  215 | void SystemClock_Config(void)
+      |      ^~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:157:8: warning: 'dht_start' defined but not used [-Wunused-function]
+  157 |   void dht_start(void)
+      |        ^~~~~~~~~
+../Core/Src/main.c:141:8: warning: 'set_gpio_input' defined but not used [-Wunused-function]
+  141 |   void set_gpio_input(void)
+      |        ^~~~~~~~~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:34:28 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Init':
+../Core/Src/main.c:132:9: warning: implicit declaration of function 'Set_Pin_Output'; did you mean 'set_gpio_output'? [-Wimplicit-function-declaration]
+  132 |         Set_Pin_Output(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~
+      |         set_gpio_output
+../Core/Src/main.c:136:9: warning: implicit declaration of function 'Set_Pin_Input'; did you mean 'set_gpio_input'? [-Wimplicit-function-declaration]
+  136 |         Set_Pin_Input(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~
+      |         set_gpio_input
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:154:43: error: 'DHT11_PORT' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                           ^~~~~~~~~~
+../Core/Src/main.c:154:55: error: 'DHT11_PIN' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                                       ^~~~~~~~~
+../Core/Src/main.c:158:71: error: expected ')' before '}' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin))
+      |                              ~                                        ^
+      |                                                                       )
+  159 |                 }
+      |                 ~                                                      
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:212:11: error: 'dhtready' undeclared (first use in this function)
+  212 |           dhtready = DHT11_Init();
+      |           ^~~~~~~~
+../Core/Src/main.c:212:22: warning: implicit declaration of function 'DHT11_Init'; did you mean 'DHT12_Init'? [-Wimplicit-function-declaration]
+  212 |           dhtready = DHT11_Init();
+      |                      ^~~~~~~~~~
+      |                      DHT12_Init
+../Core/Src/main.c:216:40: warning: implicit declaration of function 'DHT11_Read'; did you mean 'DHT12_Read'? [-Wimplicit-function-declaration]
+  216 |                           dhtdata[i] = DHT11_Read();
+      |                                        ^~~~~~~~~~
+      |                                        DHT12_Read
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:34:46 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Init':
+../Core/Src/main.c:132:9: warning: implicit declaration of function 'Set_Pin_Output'; did you mean 'set_gpio_output'? [-Wimplicit-function-declaration]
+  132 |         Set_Pin_Output(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~
+      |         set_gpio_output
+../Core/Src/main.c:136:9: warning: implicit declaration of function 'Set_Pin_Input'; did you mean 'set_gpio_input'? [-Wimplicit-function-declaration]
+  136 |         Set_Pin_Input(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~
+      |         set_gpio_input
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:154:43: error: 'DHT11_PORT' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                           ^~~~~~~~~~
+../Core/Src/main.c:154:55: error: 'DHT11_PIN' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                                       ^~~~~~~~~
+../Core/Src/main.c:158:71: error: expected ')' before '}' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin))
+      |                              ~                                        ^
+      |                                                                       )
+  159 |                 }
+      |                 ~                                                      
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:212:11: error: 'dhtready' undeclared (first use in this function)
+  212 |           dhtready = DHT11_Init();
+      |           ^~~~~~~~
+../Core/Src/main.c:212:22: warning: implicit declaration of function 'DHT11_Init'; did you mean 'DHT12_Init'? [-Wimplicit-function-declaration]
+  212 |           dhtready = DHT11_Init();
+      |                      ^~~~~~~~~~
+      |                      DHT12_Init
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:34:53 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Init':
+../Core/Src/main.c:132:9: warning: implicit declaration of function 'Set_Pin_Output'; did you mean 'set_gpio_output'? [-Wimplicit-function-declaration]
+  132 |         Set_Pin_Output(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~
+      |         set_gpio_output
+../Core/Src/main.c:136:9: warning: implicit declaration of function 'Set_Pin_Input'; did you mean 'set_gpio_input'? [-Wimplicit-function-declaration]
+  136 |         Set_Pin_Input(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~
+      |         set_gpio_input
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:154:43: error: 'DHT11_PORT' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                           ^~~~~~~~~~
+../Core/Src/main.c:154:55: error: 'DHT11_PIN' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                                       ^~~~~~~~~
+../Core/Src/main.c:158:71: error: expected ')' before '}' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin))
+      |                              ~                                        ^
+      |                                                                       )
+  159 |                 }
+      |                 ~                                                      
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:212:11: error: 'dhtready' undeclared (first use in this function)
+  212 |           dhtready = DHT12_Init();
+      |           ^~~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:35:30 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Init':
+../Core/Src/main.c:132:9: warning: implicit declaration of function 'Set_Pin_Output'; did you mean 'set_gpio_output'? [-Wimplicit-function-declaration]
+  132 |         Set_Pin_Output(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~
+      |         set_gpio_output
+../Core/Src/main.c:136:9: warning: implicit declaration of function 'Set_Pin_Input'; did you mean 'set_gpio_input'? [-Wimplicit-function-declaration]
+  136 |         Set_Pin_Input(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~
+      |         set_gpio_input
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:154:43: error: 'DHT11_PORT' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                           ^~~~~~~~~~
+../Core/Src/main.c:154:55: error: 'DHT11_PIN' undeclared (first use in this function)
+  154 |                 while (!(HAL_GPIO_ReadPin(DHT11_PORT, DHT11_PIN)))
+      |                                                       ^~~~~~~~~
+../Core/Src/main.c:158:71: error: expected ')' before '}' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin))
+      |                              ~                                        ^
+      |                                                                       )
+  159 |                 }
+      |                 ~                                                      
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:35:58 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Init':
+../Core/Src/main.c:132:9: warning: implicit declaration of function 'Set_Pin_Output'; did you mean 'set_gpio_output'? [-Wimplicit-function-declaration]
+  132 |         Set_Pin_Output(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~
+      |         set_gpio_output
+../Core/Src/main.c:136:9: warning: implicit declaration of function 'Set_Pin_Input'; did you mean 'set_gpio_input'? [-Wimplicit-function-declaration]
+  136 |         Set_Pin_Input(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~
+      |         set_gpio_input
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:158:71: error: expected ')' before '}' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin))
+      |                              ~                                        ^
+      |                                                                       )
+  159 |                 }
+      |                 ~                                                      
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:36:21 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Init':
+../Core/Src/main.c:132:9: warning: implicit declaration of function 'Set_Pin_Output'; did you mean 'set_gpio_output'? [-Wimplicit-function-declaration]
+  132 |         Set_Pin_Output(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~
+      |         set_gpio_output
+../Core/Src/main.c:136:9: warning: implicit declaration of function 'Set_Pin_Input'; did you mean 'set_gpio_input'? [-Wimplicit-function-declaration]
+  136 |         Set_Pin_Input(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~
+      |         set_gpio_input
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:158:71: error: expected ')' before '{' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin)){}
+      |                              ~                                        ^
+      |                                                                       )
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:36:50 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Init':
+../Core/Src/main.c:132:9: error: too many arguments to function 'set_gpio_output'
+  132 |         set_gpio_output(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c:113:6: note: declared here
+  113 | void set_gpio_output(void)
+      |      ^~~~~~~~~~~~~~~
+../Core/Src/main.c:136:9: error: too many arguments to function 'set_gpio_input'
+  136 |         set_gpio_input(dq_GPIO_Port, dq_Pin);
+      |         ^~~~~~~~~~~~~~
+../Core/Src/main.c:105:6: note: declared here
+  105 | void set_gpio_input(void)
+      |      ^~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:158:71: error: expected ')' before '{' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin)){}
+      |                              ~                                        ^
+      |                                                                       )
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:37:09 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'set_gpio_input':
+../Core/Src/main.c:107:9: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  107 |         GPIO_InitStruct.Pin = dq_Pin;
+      |         ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'set_gpio_output':
+../Core/Src/main.c:115:11: error: 'GPIO_InitStruct' undeclared (first use in this function)
+  115 |           GPIO_InitStruct.Mode = dq_Pin;
+      |           ^~~~~~~~~~~~~~~
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:158:71: error: expected ')' before '{' token
+  158 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin)){}
+      |                              ~                                        ^
+      |                                                                       )
+../Core/Src/main.c:159:17: error: expected expression before '}' token
+  159 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:40:46 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:9: warning: implicit declaration of function 'sprintf' [-Wimplicit-function-declaration]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:21:1: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+   20 | #include "main.h"
+  +++ |+#include <stdio.h>
+   21 | 
+../Core/Src/main.c:100:9: warning: incompatible implicit declaration of built-in function 'sprintf' [-Wbuiltin-declaration-mismatch]
+  100 |         sprintf(buf,"%04d",val);
+      |         ^~~~~~~
+../Core/Src/main.c:100:9: note: include '<stdio.h>' or provide a declaration of 'sprintf'
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:162:71: error: expected ')' before '{' token
+  162 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin)){}
+      |                              ~                                        ^
+      |                                                                       )
+../Core/Src/main.c:163:17: error: expected expression before '}' token
+  163 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:41:17 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:100:17: error: 'buf' undeclared (first use in this function)
+  100 |         sprintf(buf,"%04d",val);
+      |                 ^~~
+../Core/Src/main.c:100:17: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:162:71: error: expected ')' before '{' token
+  162 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin)){}
+      |                              ~                                        ^
+      |                                                                       )
+../Core/Src/main.c:163:17: error: expected expression before '}' token
+  163 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:41:36 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'DHT12_Read':
+../Core/Src/main.c:163:71: error: expected ')' before '{' token
+  163 |                         while((HAL_GPIO_ReadPin(dq_GPIO_Port, dq_Pin)){}
+      |                              ~                                        ^
+      |                                                                       )
+../Core/Src/main.c:164:17: error: expected expression before '}' token
+  164 |                 }
+      |                 ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:42:19 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15804	    112	   2216	  18132	   46d4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:42:59 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14992	    112	   2216	  17320	   43a8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:44:00 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:103:36: error: expected ']' before ')' token
+  103 |                 disp[i]=(~s7[buf[i])&0xf];
+      |                                    ^
+      |                                    ]
+../Core/Src/main.c:103:33: warning: array subscript has type 'char' [-Wchar-subscripts]
+  103 |                 disp[i]=(~s7[buf[i])&0xf];
+      |                              ~~~^~~
+../Core/Src/main.c:103:41: error: expected ';' before ']' token
+  103 |                 disp[i]=(~s7[buf[i])&0xf];
+      |                                         ^
+      |                                         ;
+../Core/Src/main.c:102:9: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+  102 |         for(uint8_t i=0;i<4;i++)
+      |         ^~~
+../Core/Src/main.c:103:41: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+  103 |                 disp[i]=(~s7[buf[i])&0xf];
+      |                                         ^
+../Core/Src/main.c:103:41: error: expected statement before ']' token
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:44:10 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'seg_disp':
+../Core/Src/main.c:103:36: error: expected ']' before ')' token
+  103 |                 disp[i]=~(s7[buf[i])&0xf];
+      |                                    ^
+      |                                    ]
+../Core/Src/main.c:103:33: warning: array subscript has type 'char' [-Wchar-subscripts]
+  103 |                 disp[i]=~(s7[buf[i])&0xf];
+      |                              ~~~^~~
+../Core/Src/main.c:103:41: error: expected ';' before ']' token
+  103 |                 disp[i]=~(s7[buf[i])&0xf];
+      |                                         ^
+      |                                         ;
+../Core/Src/main.c:102:9: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+  102 |         for(uint8_t i=0;i<4;i++)
+      |         ^~~
+../Core/Src/main.c:103:41: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+  103 |                 disp[i]=~(s7[buf[i])&0xf];
+      |                                         ^
+../Core/Src/main.c:103:41: error: expected statement before ']' token
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+11:44:25 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14992	    112	   2216	  17320	   43a8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:44:37 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14996	    112	   2216	  17324	   43ac	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:47:39 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14988	    112	   2216	  17316	   43a4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:48:10 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14996	    112	   2216	  17324	   43ac	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:48:26 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14996	    112	   2216	  17324	   43ac	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:48:45 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14988	    112	   2216	  17316	   43a4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+11:49:04 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14992	    112	   2216	  17320	   43a8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:14:07 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14988	    112	   2216	  17316	   43a4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:15:07 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14988	    112	   2216	  17316	   43a4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:16:23 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15796	    112	   2216	  18124	   46cc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:17:02 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15796	    112	   2216	  18124	   46cc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:17:47 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:225:27: error: expected statement before ')' token
+  225 |                           );
+      |                           ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+13:17:56 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:225:27: error: expected statement before ')' token
+  225 |                           )
+      |                           ^
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+13:18:02 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14996	    112	   2216	  17324	   43ac	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:18:35 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14992	    112	   2216	  17320	   43a8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:20:28 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15792	    112	   2216	  18120	   46c8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:20:47 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15792	    112	   2216	  18120	   46c8	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:28:14 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:226:27: error: 'TH' undeclared (first use in this function); did you mean 'RH'?
+  226 |                           TH=dhtdata[2];
+      |                           ^~
+      |                           RH
+../Core/Src/main.c:226:27: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+13:28:30 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15848	    112	   2216	  18176	   4700	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:35:23 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15844	    112	   2216	  18172	   46fc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:35:45 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-size  seg0706.elf 
+   text	   data	    bss	    dec	    hex	filename
+  15844	    112	   2216	  18172	   46fc	seg0706.elf
+Finished building: default.size.stdout
+ 
+13:36:27 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15812	    112	   2216	  18140	   46dc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:38:46 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:225:32: error: 'dht' undeclared (first use in this function)
+  225 |                           RH=((dht[0]<<8)+dth[1])/10.0;
+      |                                ^~~
+../Core/Src/main.c:225:32: note: each undeclared identifier is reported only once for each function it appears in
+../Core/Src/main.c:225:43: error: 'dth' undeclared (first use in this function)
+  225 |                           RH=((dht[0]<<8)+dth[1])/10.0;
+      |                                           ^~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+13:39:04 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:225:47: error: 'dthdata' undeclared (first use in this function); did you mean 'dhtdata'?
+  225 |                           RH=((dhtdata[0]<<8)+dthdata[1])/10.0;
+      |                                               ^~~~~~~
+      |                                               dhtdata
+../Core/Src/main.c:225:47: note: each undeclared identifier is reported only once for each function it appears in
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+13:39:25 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  20420	    112	   2216	  22748	   58dc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:41:38 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  22196	    112	   2216	  24524	   5fcc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:42:06 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  22212	    112	   2216	  24540	   5fdc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:42:32 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  22212	    112	   2216	  24540	   5fdc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:43:24 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:12: warning: unused variable 'checksum' [-Wunused-variable]
+  207 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:206:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  206 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  14984	    112	   2216	  17312	   43a0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:53:41 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  22212	    112	   2216	  24540	   5fdc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+13:53:57 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-size  seg0706.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22212	    112	   2216	  24540	   5fdc	seg0706.elf
+Finished building: default.size.stdout
+ 
+13:54:13 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-size  seg0706.elf 
+   text	   data	    bss	    dec	    hex	filename
+  22212	    112	   2216	  24540	   5fdc	seg0706.elf
+Finished building: default.size.stdout
+ 
+14:00:17 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c:106:6: error: conflicting types for 'seg_disp'; have 'void(float)'
+  106 | void seg_disp(float val){
+      |      ^~~~~~~~
+../Core/Src/main.c:100:6: note: previous definition of 'seg_disp' with type 'void(uint16_t)' {aka 'void(short unsigned int)'}
+  100 | void seg_disp(uint16_t val){
+      |      ^~~~~~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:221:12: warning: unused variable 'checksum' [-Wunused-variable]
+  221 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:220:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  220 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+make: *** [Core/Src/subdir.mk:34: Core/Src/main.o] Error 1
+"make -j8 all" terminated with exit code 2. Build might be incomplete.
+14:00:28 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:221:12: warning: unused variable 'checksum' [-Wunused-variable]
+  221 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:220:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  220 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  16788	    116	   2212	  19116	   4aac	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:02:28 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:220:12: warning: unused variable 'checksum' [-Wunused-variable]
+  220 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:219:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  219 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  16756	    116	   2204	  19076	   4a84	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:03:00 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:220:12: warning: unused variable 'checksum' [-Wunused-variable]
+  220 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:219:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  219 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  16756	    116	   2204	  19076	   4a84	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:07:31 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:227:12: warning: unused variable 'checksum' [-Wunused-variable]
+  227 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:226:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  226 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15260	    116	   2212	  17588	   44b4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:08:25 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:227:12: warning: unused variable 'checksum' [-Wunused-variable]
+  227 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:226:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  226 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  17876	    128	   2216	  20220	   4efc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:08:53 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:227:12: warning: unused variable 'checksum' [-Wunused-variable]
+  227 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:226:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  226 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  17876	    128	   2216	  20220	   4efc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:09:57 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:229:12: warning: unused variable 'checksum' [-Wunused-variable]
+  229 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:228:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  228 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15268	    116	   2204	  17588	   44b4	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:11:25 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:233:12: warning: unused variable 'checksum' [-Wunused-variable]
+  233 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:232:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  232 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  16864	    116	   2204	  19184	   4af0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:12:32 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:233:12: warning: unused variable 'checksum' [-Wunused-variable]
+  233 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:232:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  232 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  15292	    116	   2204	  17612	   44cc	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+14:13:30 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:233:12: warning: unused variable 'checksum' [-Wunused-variable]
+  233 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:232:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  232 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  16864	    116	   2204	  19184	   4af0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 

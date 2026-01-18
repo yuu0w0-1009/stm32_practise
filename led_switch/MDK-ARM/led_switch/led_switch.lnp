@@ -1,0 +1,26 @@
+--cpu Cortex-M0+
+"led_switch\startup_stm32l053xx.o"
+"led_switch\main.o"
+"led_switch\stm32l0xx_it.o"
+"led_switch\stm32l0xx_hal_msp.o"
+"led_switch\stm32l0xx_hal_tim.o"
+"led_switch\stm32l0xx_hal_tim_ex.o"
+"led_switch\stm32l0xx_hal.o"
+"led_switch\stm32l0xx_hal_i2c.o"
+"led_switch\stm32l0xx_hal_i2c_ex.o"
+"led_switch\stm32l0xx_hal_rcc.o"
+"led_switch\stm32l0xx_hal_rcc_ex.o"
+"led_switch\stm32l0xx_hal_flash_ramfunc.o"
+"led_switch\stm32l0xx_hal_flash.o"
+"led_switch\stm32l0xx_hal_flash_ex.o"
+"led_switch\stm32l0xx_hal_gpio.o"
+"led_switch\stm32l0xx_hal_dma.o"
+"led_switch\stm32l0xx_hal_pwr.o"
+"led_switch\stm32l0xx_hal_pwr_ex.o"
+"led_switch\stm32l0xx_hal_cortex.o"
+"led_switch\stm32l0xx_hal_exti.o"
+"led_switch\system_stm32l0xx.o"
+--strict --scatter "led_switch\led_switch.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "led_switch.map" -o led_switch\led_switch.axf

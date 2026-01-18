@@ -1,0 +1,26 @@
+--cpu Cortex-M0+
+"timmer_test\startup_stm32l053xx.o"
+"timmer_test\main.o"
+"timmer_test\stm32l0xx_it.o"
+"timmer_test\stm32l0xx_hal_msp.o"
+"timmer_test\stm32l0xx_hal_tim.o"
+"timmer_test\stm32l0xx_hal_tim_ex.o"
+"timmer_test\stm32l0xx_hal.o"
+"timmer_test\stm32l0xx_hal_i2c.o"
+"timmer_test\stm32l0xx_hal_i2c_ex.o"
+"timmer_test\stm32l0xx_hal_rcc.o"
+"timmer_test\stm32l0xx_hal_rcc_ex.o"
+"timmer_test\stm32l0xx_hal_flash_ramfunc.o"
+"timmer_test\stm32l0xx_hal_flash.o"
+"timmer_test\stm32l0xx_hal_flash_ex.o"
+"timmer_test\stm32l0xx_hal_gpio.o"
+"timmer_test\stm32l0xx_hal_dma.o"
+"timmer_test\stm32l0xx_hal_pwr.o"
+"timmer_test\stm32l0xx_hal_pwr_ex.o"
+"timmer_test\stm32l0xx_hal_cortex.o"
+"timmer_test\stm32l0xx_hal_exti.o"
+"timmer_test\system_stm32l0xx.o"
+--strict --scatter "timmer_test\timmer_test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "timmer_test.map" -o timmer_test\timmer_test.axf

@@ -1,0 +1,24 @@
+14:13:30 **** Incremental Build of configuration Debug for project seg0706 ****
+make -j8 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m0plus -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32L053xx -c -I../Core/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc -I../Drivers/STM32L0xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32L0xx/Include -I../Drivers/CMSIS/Include -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfloat-abi=soft -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:233:12: warning: unused variable 'checksum' [-Wunused-variable]
+  233 |   uint16_t checksum;
+      |            ^~~~~~~~
+../Core/Src/main.c:232:11: warning: unused variable 'dhtdata' [-Wunused-variable]
+  232 |   uint8_t dhtdata[5];
+      |           ^~~~~~~
+arm-none-eabi-gcc -o "seg0706.elf" @"objects.list"   -mcpu=cortex-m0plus -T"C:\arm\seg0706\STM32L053R8TX_FLASH.ld" --specs=nosys.specs -Wl,-Map="seg0706.map" -Wl,--gc-sections -static --specs=nano.specs -mfloat-abi=soft -mthumb -Wl,--start-group -lc -lm -Wl,--end-group
+Finished building target: seg0706.elf
+ 
+arm-none-eabi-size  seg0706.elf 
+arm-none-eabi-objdump -h -S seg0706.elf  > "seg0706.list"
+   text	   data	    bss	    dec	    hex	filename
+  16864	    116	   2204	  19184	   4af0	seg0706.elf
+Finished building: default.size.stdout
+ 
+Finished building: seg0706.list
+ 
+
+14:13:31 Build Finished. 0 errors, 2 warnings. (took 873ms)
+
